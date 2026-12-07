@@ -3,12 +3,12 @@ plugins {
 }
 
 android {
-    namespace = 'dev.hyperos4.fpslock'
+    namespace = 'io.github.hyper.fpslock'
     compileSdk = 36
     buildToolsVersion = '36.1.0'
 
     defaultConfig {
-        applicationId = 'dev.hyperos4.fpslock'
+        applicationId = 'io.github.hyper.fpslock'
         minSdk = 26
         targetSdk = 36
         versionCode = 1

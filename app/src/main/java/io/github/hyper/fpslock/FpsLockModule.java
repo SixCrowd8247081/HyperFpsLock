@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-only
-package dev.hyperos4.fpslock;
+package io.github.hyper.fpslock;
 
 import android.content.pm.ApplicationInfo;
 import android.util.Log;
