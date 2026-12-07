@@ -1,0 +1,26 @@
+plugins {
+    id 'com.android.application' version '9.1.0'
+}
+
+android {
+    namespace = 'dev.hyperos4.fpslock'
+    compileSdk = 36
+    buildToolsVersion = '36.1.0'
+
+    defaultConfig {
+        applicationId = 'dev.hyperos4.fpslock'
+        minSdk = 26
+        targetSdk = 36
+        versionCode = 1
+        versionName = '1.0.0'
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    compileOnly 'io.github.libxposed:api:102.0.0'
+}
