@@ -1,16 +1,14 @@
 # Hyper锁定帧率上限
 
-小米 HyperOS 的独立 LSPosed 模块。它阻止「电量与性能」通过一条自动刷新率策略改写系统选定的刷新率上限。**不会把屏幕固定在某个 Hz，也不会解锁游戏帧率。**
+小米 HyperOS 的独立 LSPosed 模块。它阻止「电量与性能」通过一条自动刷新率策略改写系统选定的刷新率上限。**仅跳过高刷白名单，出现性能问题自行排查**
 
 **版本 1.0.0** · 需要支持 **Modern Xposed API 102** 的框架
 
 ## 下载与安装
 
-1. 从 [v1.0.0 发布页](https://github.com/SixCrowd8247081/HyperFpsLock/releases/tag/v1.0.0) 下载正式签名 APK。同页提供 SHA-256 校验文件。
+1. 从 [发布页](https://github.com/SixCrowd8247081/HyperFpsLock/releases) 下载正式签名 APK。同页提供 SHA-256 校验文件。
 2. 在 LSPosed 中启用模块，作用域只选 **电量与性能**（`com.miui.powerkeeper`），不用勾选系统框架。如果其他模块已启用同类功能，请先关闭那一项。
 3. 重启手机，在 LSPosed 日志中搜索 `HyperFpsLock`。`Hook installed` 表示挂钩成功；`Skipped` 表示未挂钩。禁用模块后重启即可恢复。
-
-如果手机上已有同版号的包，以本页提供的 APK 和校验文件为准。安装时若提示签名冲突或版本降级，先卸载旧包。
 
 ## 原理与兼容性
 
@@ -29,6 +27,5 @@
 
 ## 参考与许可证
 
-策略入口参考 [HyperCeiler 的 LockMaxFps](https://github.com/ReChronoRain/HyperCeiler/blob/66fd3f3d12c9082f8b5f4dd70b64ba56b14b94a8/library/libhook/src/main/java/com/sevtinge/hyperceiler/libhook/rules/powerkeeper/LockMaxFps.kt)。本模块用 Java 和 Modern Xposed API 102 独立实现，不依赖或打包 HyperCeiler，也不是其官方发布。
-
+策略入口参考 HyperCeiler 的 LockMaxFps。用 Java 和 Modern Xposed API 102 独立实现
 本项目按 [GNU Affero General Public License v3](LICENSE) 发布。
